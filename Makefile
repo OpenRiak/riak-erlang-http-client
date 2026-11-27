@@ -1,17 +1,13 @@
-.PHONY: rel deps doc
+.PHONY: rel doc lint dialyzer clean distclean test
 
-PROJDIR := $(realpath $(CURDIR))
-REBAR := $(PROJDIR)/rebar3
+REBAR ?= ../riak/rebar3
 
-all: deps compile
+all: compile
 
 lint: xref dialyzer
 
 compile: deps
 	$(REBAR) compile
-
-deps:
-	@$(REBAR) get-deps
 
 clean:
 	@$(REBAR) clean

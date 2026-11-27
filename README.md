@@ -1,6 +1,6 @@
 # riak-erlang-http-client
 
-![Riak Erlang HTTP Client OpenRiak Status](https://github.com/OpenRiak/riak-erlang-http-client/actions/workflows/erlang.yml/badge.svg?branch=openriak-3.4)
+![Riak Erlang HTTP Client OpenRiak Status](https://github.com/OpenRiak/riak-erlang-http-client/actions/workflows/erlang.yml/badge.svg?branch=openriak-3.6)
 
 ## Overview
 
